@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "image": "gameplay_atlas.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 512,
+      "h": 392
+    },
+    "scale": "1",
+    "padding": 4
+  },
+  "frames": {
+    "monolith_b1_2": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 148,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 10,
+        "w": 148,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "monolith_b1_0": {
+      "frame": {
+        "x": 156,
+        "y": 4,
+        "w": 146,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 10,
+        "w": 146,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "monolith_b1_1": {
+      "frame": {
+        "x": 306,
+        "y": 4,
+        "w": 146,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 10,
+        "w": 146,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "reactor_pedestal": {
+      "frame": {
+        "x": 4,
+        "y": 244,
+        "w": 122,
+        "h": 79
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 24,
+        "w": 122,
+        "h": 79
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      }
+    },
+    "reactor_pedestal_gold": {
+      "frame": {
+        "x": 130,
+        "y": 244,
+        "w": 122,
+        "h": 79
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 24,
+        "w": 122,
+        "h": 79
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      }
+    },
+    "crystal_b1": {
+      "frame": {
+        "x": 256,
+        "y": 244,
+        "w": 44,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 3,
+        "w": 44,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 80
+      }
+    },
+    "drone_laser": {
+      "frame": {
+        "x": 304,
+        "y": 244,
+        "w": 66,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 4,
+        "w": 66,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 72,
+        "h": 72
+      }
+    },
+    "drone_drill": {
+      "frame": {
+        "x": 374,
+        "y": 244,
+        "w": 66,
+        "h": 63
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 4,
+        "w": 66,
+        "h": 63
+      },
+      "sourceSize": {
+        "w": 72,
+        "h": 72
+      }
+    },
+    "drone_golden_scout": {
+      "frame": {
+        "x": 4,
+        "y": 327,
+        "w": 66,
+        "h": 61
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 5,
+        "w": 66,
+        "h": 61
+      },
+      "sourceSize": {
+        "w": 72,
+        "h": 72
+      }
+    },
+    "orb_supercharged": {
+      "frame": {
+        "x": 74,
+        "y": 327,
+        "w": 60,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 7,
+        "w": 60,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      }
+    },
+    "lum_shard_gold": {
+      "frame": {
+        "x": 138,
+        "y": 327,
+        "w": 19,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 2,
+        "w": 19,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      }
+    }
+  }
+}

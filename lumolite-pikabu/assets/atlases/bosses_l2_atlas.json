@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "image": "bosses_l2_atlas.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 861
+    },
+    "scale": "1",
+    "padding": 4
+  },
+  "frames": {
+    "boss_l2b3_enrage": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 232,
+        "h": 229
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 13,
+        "w": 232,
+        "h": 229
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b1_enrage": {
+      "frame": {
+        "x": 240,
+        "y": 4,
+        "w": 219,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 18,
+        "w": 219,
+        "h": 219
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b4_enrage": {
+      "frame": {
+        "x": 463,
+        "y": 4,
+        "w": 232,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 19,
+        "w": 232,
+        "h": 217
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b3_idle_0": {
+      "frame": {
+        "x": 699,
+        "y": 4,
+        "w": 189,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 33,
+        "y": 22,
+        "w": 189,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b4_charge": {
+      "frame": {
+        "x": 4,
+        "y": 237,
+        "w": 220,
+        "h": 211
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 22,
+        "w": 220,
+        "h": 211
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b1_idle_1": {
+      "frame": {
+        "x": 228,
+        "y": 237,
+        "w": 232,
+        "h": 209
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 23,
+        "w": 232,
+        "h": 209
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b4_idle_1": {
+      "frame": {
+        "x": 464,
+        "y": 237,
+        "w": 208,
+        "h": 209
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24,
+        "y": 23,
+        "w": 208,
+        "h": 209
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b3_charge": {
+      "frame": {
+        "x": 676,
+        "y": 237,
+        "w": 207,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24,
+        "y": 24,
+        "w": 207,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b2_enrage": {
+      "frame": {
+        "x": 4,
+        "y": 452,
+        "w": 229,
+        "h": 207
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 24,
+        "w": 229,
+        "h": 207
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b1_charge": {
+      "frame": {
+        "x": 237,
+        "y": 452,
+        "w": 230,
+        "h": 206
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 25,
+        "w": 230,
+        "h": 206
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b3_idle_1": {
+      "frame": {
+        "x": 471,
+        "y": 452,
+        "w": 195,
+        "h": 199
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 30,
+        "y": 28,
+        "w": 195,
+        "h": 199
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b1_idle_0": {
+      "frame": {
+        "x": 670,
+        "y": 452,
+        "w": 215,
+        "h": 196
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 30,
+        "w": 215,
+        "h": 196
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b2_charge": {
+      "frame": {
+        "x": 4,
+        "y": 663,
+        "w": 232,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 31,
+        "w": 232,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b2_idle_1": {
+      "frame": {
+        "x": 240,
+        "y": 663,
+        "w": 218,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 31,
+        "w": 218,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b2_idle_0": {
+      "frame": {
+        "x": 462,
+        "y": 663,
+        "w": 156,
+        "h": 184
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 50,
+        "y": 36,
+        "w": 156,
+        "h": 184
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "boss_l2b4_idle_0": {
+      "frame": {
+        "x": 622,
+        "y": 663,
+        "w": 203,
+        "h": 178
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 39,
+        "w": 203,
+        "h": 178
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    }
+  }
+}

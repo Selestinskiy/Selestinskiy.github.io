@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "image": "drones_l2_atlas.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 256,
+      "h": 168
+    },
+    "scale": "1",
+    "padding": 4
+  },
+  "frames": {
+    "drone_golden_scout_l2_0": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 58,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 2,
+        "w": 58,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 72,
+        "h": 72
+      }
+    },
+    "orb_supercharged_l2_1": {
+      "frame": {
+        "x": 66,
+        "y": 4,
+        "w": 60,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 60,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      }
+    },
+    "orb_supercharged_l2": {
+      "frame": {
+        "x": 130,
+        "y": 4,
+        "w": 60,
+        "h": 53
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 5,
+        "w": 60,
+        "h": 53
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      }
+    },
+    "drone_golden_scout_l2_1": {
+      "frame": {
+        "x": 4,
+        "y": 76,
+        "w": 68,
+        "h": 45
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 13,
+        "w": 68,
+        "h": 45
+      },
+      "sourceSize": {
+        "w": 72,
+        "h": 72
+      }
+    },
+    "drone_laser_l2_0": {
+      "frame": {
+        "x": 76,
+        "y": 76,
+        "w": 68,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 15,
+        "w": 68,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 72,
+        "h": 72
+      }
+    },
+    "drone_drill_l2_0": {
+      "frame": {
+        "x": 148,
+        "y": 76,
+        "w": 68,
+        "h": 39
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 16,
+        "w": 68,
+        "h": 39
+      },
+      "sourceSize": {
+        "w": 72,
+        "h": 72
+      }
+    },
+    "drone_drill_l2_1": {
+      "frame": {
+        "x": 4,
+        "y": 125,
+        "w": 68,
+        "h": 39
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 16,
+        "w": 68,
+        "h": 39
+      },
+      "sourceSize": {
+        "w": 72,
+        "h": 72
+      }
+    },
+    "drone_laser_l2_1": {
+      "frame": {
+        "x": 76,
+        "y": 125,
+        "w": 68,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 18,
+        "w": 68,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 72,
+        "h": 72
+      }
+    },
+    "shard_l2": {
+      "frame": {
+        "x": 148,
+        "y": 125,
+        "w": 26,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 2,
+        "w": 26,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      }
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "image": "biomes_l1_atlas.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 484
+    },
+    "scale": "1",
+    "padding": 4
+  },
+  "frames": {
+    "monolith_l1b2_2": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 148,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 10,
+        "w": 148,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "monolith_l1b3_2": {
+      "frame": {
+        "x": 156,
+        "y": 4,
+        "w": 148,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 10,
+        "w": 148,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "monolith_l1b2_0": {
+      "frame": {
+        "x": 308,
+        "y": 4,
+        "w": 147,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 10,
+        "w": 147,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "monolith_l1b2_1": {
+      "frame": {
+        "x": 459,
+        "y": 4,
+        "w": 146,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 10,
+        "w": 146,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "monolith_l1b3_0": {
+      "frame": {
+        "x": 609,
+        "y": 4,
+        "w": 146,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 10,
+        "w": 146,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "monolith_l1b3_1": {
+      "frame": {
+        "x": 759,
+        "y": 4,
+        "w": 146,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 10,
+        "w": 146,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "monolith_l1b4_0": {
+      "frame": {
+        "x": 4,
+        "y": 244,
+        "w": 141,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 10,
+        "w": 141,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "monolith_l1b4_1": {
+      "frame": {
+        "x": 149,
+        "y": 244,
+        "w": 141,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 10,
+        "w": 141,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "monolith_l1b4_2": {
+      "frame": {
+        "x": 294,
+        "y": 244,
+        "w": 141,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 10,
+        "w": 141,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 256
+      }
+    },
+    "crystal_l1b4": {
+      "frame": {
+        "x": 439,
+        "y": 244,
+        "w": 43,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 3,
+        "w": 43,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 80
+      }
+    },
+    "crystal_l1b2": {
+      "frame": {
+        "x": 486,
+        "y": 244,
+        "w": 41,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 3,
+        "w": 41,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 80
+      }
+    },
+    "crystal_l1b3": {
+      "frame": {
+        "x": 531,
+        "y": 244,
+        "w": 41,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 3,
+        "w": 41,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 80
+      }
+    }
+  }
+}
