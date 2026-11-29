@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Lumolite (Люмолит) — Аркадный кликер</title>
+  <title>Игры разработчика — Lumolite &amp; Tinker Shelf</title>
   <style>
     :root { color-scheme: dark; }
     body {
@@ -17,19 +17,30 @@
       justify-content: center;
       padding: 24px;
     }
+    .stack {
+      width: 100%;
+      max-width: 680px;
+      display: grid;
+      gap: 20px;
+    }
     .card {
-      max-width: 640px;
       background: rgba(20, 26, 46, 0.92);
       border: 1px solid rgba(54, 209, 220, 0.25);
       border-radius: 16px;
-      padding: 32px 28px;
+      padding: 28px;
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
     }
-    h1 { margin: 0 0 8px; color: #36d1dc; font-size: 2rem; }
-    .sub { color: #ffd166; font-weight: 600; margin-bottom: 18px; }
+    .card.tinker {
+      background: rgba(20, 32, 43, 0.94);
+      border-color: rgba(230, 188, 114, 0.38);
+    }
+    h1, h2 { margin: 0 0 8px; color: #36d1dc; font-size: 1.8rem; }
+    .card.tinker h2 { color: #f6c16c; }
+    .sub { color: #ffd166; font-weight: 600; margin-bottom: 16px; }
+    .card.tinker .sub { color: #2ec4b6; }
     p { line-height: 1.6; color: #cfd9f5; }
     ul { line-height: 1.7; color: #cfd9f5; padding-left: 20px; }
-    .links { margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .links { margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap; }
     .btn {
       display: inline-block;
       padding: 10px 16px;
@@ -40,25 +51,49 @@
       text-decoration: none;
       font-weight: 600;
     }
-    .btn:hover { background: #233058; }
-    footer { margin-top: 24px; font-size: 0.88rem; color: #8c99bc; }
+    .card.tinker .btn {
+      background: #1d2e3d;
+      color: #f6c16c;
+      border-color: rgba(230, 188, 114, 0.42);
+    }
+    .btn:hover { filter: brightness(1.12); }
+    footer { margin-top: 18px; font-size: 0.88rem; color: #8c99bc; }
   </style>
 </head>
 <body>
-  <main class="card">
-    <h1>Lumolite / Люмолит</h1>
-    <div class="sub">Тактильный аркадный кликер с орбитальной физикой и престижем</div>
-    <p>Разрушай кристальные монолиты, запускай рикошет-сферы и добывающих дронов, пробивай орбитальные щиты и побеждай боссов на 120 уровнях в 3 уникальных локациях.</p>
-    <ul>
-      <li>3 локации, 12 биомов и 12 анимированных боссов</li>
-      <li>19 рогалик-карт билда и интерактивное Древо способностей</li>
-      <li>Престиж, Золотое Восхождение, Альбом минералов и 28 достижений</li>
-    </ul>
-    <div class="links">
-      <a class="btn" href="./privacy.html">Политика конфиденциальности</a>
-      <a class="btn" href="mailto:dmitrigames13@gmail.com">Поддержка разработчика</a>
-    </div>
-    <footer>Пакет Android: <code>ru.lumolite.game</code> &bull; Возрастной рейтинг: 0+</footer>
-  </main>
+  <div class="stack">
+    <main class="card">
+      <h1>Lumolite / Люмолит</h1>
+      <div class="sub">Тактильный аркадный кликер с орбитальной физикой и престижем</div>
+      <p>Разрушай кристальные монолиты, запускай рикошет-сферы и добывающих дронов, пробивай орбитальные щиты и побеждай боссов на 120 уровнях в 3 уникальных локациях.</p>
+      <ul>
+        <li>3 локации, 12 биомов и 12 анимированных боссов</li>
+        <li>19 рогалик-карт билда и интерактивное Древо способностей</li>
+        <li>Престиж, Золотое Восхождение, Альбом минералов и 28 достижений</li>
+      </ul>
+      <div class="links">
+        <a class="btn" href="./privacy.html">Политика конфиденциальности</a>
+        <a class="btn" href="mailto:dmitrigames13@gmail.com">Поддержка разработчика</a>
+      </div>
+      <footer>Пакет Android: <code>ru.lumolite.game</code> &bull; Возрастной рейтинг: 0+</footer>
+    </main>
+
+    <section class="card tinker">
+      <h2>Tinker Shelf / Полка Мастера</h2>
+      <div class="sub">Уютная 3D-головоломка по разборке механических игрушек из эмали и латуни</div>
+      <p>Вращайте объёмные миниатюры на 360°, выкручивайте цветные болты в подходящие шкатулки, снимайте пластины слой за слоем и собирайте коллекцию трофеев на своей Полке Мастера.</p>
+      <ul>
+        <li>45+ уровней с ретро-камерами, совами, маяками, снежными шарами и яйцами Фаберже</li>
+        <li>Парные защёлки, ледяные печати, каскад Fever ×3 и ежедневный «Вызов дня»</li>
+        <li>3D-шкаф трофеев с 10 улучшениями мастерской и режимом осмотра на 360°</li>
+      </ul>
+      <div class="links">
+        <a class="btn" href="./tinker-shelf/">Страница игры</a>
+        <a class="btn" href="./tinker-shelf/privacy.html">Политика конфиденциальности</a>
+        <a class="btn" href="mailto:dmitrigames13@gmail.com">Поддержка</a>
+      </div>
+      <footer>Пакет Android: <code>ru.tinkershelf.game</code> &bull; Возрастной рейтинг: 0+ &bull; <a style="color:#2ec4b6" href="./app-ads.txt">app-ads.txt</a></footer>
+    </section>
+  </div>
 </body>
 </html>
