@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Полка Мастера — 3D-головоломка</title>
+    <style>
+      html,
+      body,
+      #app {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #14202b;
+        touch-action: none;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+      }
+      #boot-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        padding: 24px;
+        box-sizing: border-box;
+        background:
+          radial-gradient(circle at 50% 38%, rgba(228, 185, 107, 0.16) 0%, rgba(26, 43, 59, 0.94) 48%, #0e1720 100%);
+        color: #f7efe2;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        transition: opacity 0.28s ease-out;
+      }
+      .boot-emblem {
+        position: relative;
+        width: 84px;
+        height: 84px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        background: radial-gradient(circle at 35% 30%, #2a3e52, #121d27);
+        border: 2px solid rgba(228, 185, 107, 0.55);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 240, 210, 0.22);
+      }
+      .boot-gear {
+        width: 50px;
+        height: 50px;
+        animation: bootSpin 5.5s linear infinite;
+      }
+      .boot-title {
+        margin: 0;
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: clamp(24px, 5vw, 34px);
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: #f9e6c1;
+        text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+      }
+      .boot-sub {
+        margin: -6px 0 4px;
+        font-size: clamp(12px, 2.8vw, 14px);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: rgba(228, 185, 107, 0.85);
+      }
+      .boot-track {
+        width: min(240px, 68vw);
+        height: 8px;
+        border-radius: 999px;
+        padding: 2px;
+        background: rgba(10, 16, 23, 0.85);
+        border: 1px solid rgba(228, 185, 107, 0.35);
+        box-sizing: border-box;
+        overflow: hidden;
+      }
+      #boot-splash-bar {
+        width: 16%;
+        height: 100%;
+        border-radius: 999px;
+        background: linear-gradient(90deg, #b87e34, #f0c97a, #ffe2a6);
+        box-shadow: 0 0 10px rgba(240, 201, 122, 0.5);
+        transition: width 0.24s ease-out;
+      }
+      .boot-status {
+        margin: 0;
+        font-size: 13px;
+        color: rgba(247, 239, 226, 0.76);
+        text-align: center;
+      }
+      @keyframes bootSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-03a5cd7f.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-core-7a2a11ad.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-module-e662a2f2.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-addons-1dee7f67.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-afd8523e.css">
+    <script async src="https://games.pikabu.ru/sdk/sdk.js"></script>
+  </head>
+  <body>
+    <div id="boot-splash" role="status" aria-live="polite">
+      <div class="boot-emblem">
+        <svg class="boot-gear" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path
+            d="M28.2 6h7.6l1.4 6.2c1.9.5 3.7 1.3 5.4 2.3l5.4-3.4 5.4 5.4-3.4 5.4c1 1.7 1.8 3.5 2.3 5.4L58 28.2v7.6l-6.2 1.4c-.5 1.9-1.3 3.7-2.3 5.4l3.4 5.4-5.4 5.4-5.4-3.4c-1.7 1-3.5 1.8-5.4 2.3L35.8 58h-7.6l-1.4-6.2c-1.9-.5-3.7-1.3-5.4-2.3l-5.4 3.4-5.4-5.4 3.4-5.4c-1-1.7-1.8-3.5-2.3-5.4L6 35.8v-7.6l6.2-1.4c.5-1.9 1.3-3.7 2.3-5.4l-3.4-5.4 5.4-5.4 5.4 3.4c1.7-1 3.5-1.8 5.4-2.3L28.2 6z"
+            fill="#e4b96b"
+            stroke="#fff1cf"
+            stroke-width="2"
+            stroke-linejoin="round"
+          />
+          <circle cx="32" cy="32" r="10.5" fill="#172533" stroke="#fff1cf" stroke-width="2.2" />
+          <circle cx="32" cy="32" r="4" fill="#e4b96b" />
+        </svg>
+      </div>
+      <h1 class="boot-title">Tinker Shelf</h1>
+      <div class="boot-sub" id="boot-splash-sub">Clockmaker's Atelier</div>
+      <div class="boot-track"><div id="boot-splash-bar"></div></div>
+      <p class="boot-status" id="boot-splash-msg">Preparing the workshop...</p>
+    </div>
+    <div id="app"></div>
+    <script>
+      (function () {
+        var qs = typeof location !== 'undefined' ? location.search : '';
+        var m = /[?&]lang=([a-zA-Z-]+)/.exec(qs);
+        var lang = (m ? m[1] : (typeof navigator !== 'undefined' && navigator.language) || 'en').toLowerCase();
+        if (lang.indexOf('ru') === 0) {
+          var sub = document.getElementById('boot-splash-sub');
+          var msg = document.getElementById('boot-splash-msg');
+          if (sub) sub.textContent = 'Мастерская часовщика';
+          if (msg) msg.textContent = 'Подготавливаем мастерскую...';
+        }
+        window.__setBootSplash = function (pct, hide) {
+          var bar = document.getElementById('boot-splash-bar');
+          if (bar) {
+            var clamped = Math.max(0, Math.min(100, Number(pct) || 0));
+            bar.style.width = clamped + '%';
+          }
+          if (hide) {
+            var el = document.getElementById('boot-splash');
+            if (el) {
+              el.style.pointerEvents = 'none';
+              el.style.opacity = '0';
+              window.setTimeout(function () {
+                if (el.parentNode) el.parentNode.removeChild(el);
+              }, 320);
+            }
+          }
+        };
+      })();
+    </script>
+  </body>
+</html>
